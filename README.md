@@ -1,14 +1,54 @@
-# Student Performance Analysis
+# 📊 Student Performance Dashboard
 
-## Project Overview
+An interactive dashboard for analyzing student academic performance using Python, NumPy, Pandas, Matplotlib, and Streamlit.
 
-This project explores student academic performance using Python, NumPy, Pandas, and Matplotlib.
+## 🚀 Live Demo
 
-The goal is to analyze how study hours and attendance relate to students' exam scores, identify performance patterns, and visualize the results.
+[**Open Student Performance Dashboard**](https://zodiac-ast-student-performance-dashboard-app-2oaqjd.streamlit.app/)
 
-## Dataset Description
+## 📌 Project Overview
 
-The dataset contains 15 student records and the following columns:
+The Student Performance Dashboard is a data analysis project designed to explore the relationship between students' study habits, attendance, previous scores, and exam performance.
+
+It uses Python data analysis libraries and Streamlit to create an interactive dashboard where users can filter student records, explore statistics, and visualize academic performance.
+
+## 🎯 Project Objectives
+
+- Analyze student academic performance.
+- Explore the relationship between study hours and exam scores.
+- Investigate attendance and academic performance.
+- Calculate score improvements.
+- Categorize students based on exam scores.
+- Build an interactive dashboard using Streamlit.
+
+## 🛠️ Technologies Used
+
+- **Python** – Main programming language.
+- **NumPy** – Numerical operations and feature engineering.
+- **Pandas** – Data manipulation and analysis.
+- **Matplotlib** – Data visualization.
+- **Streamlit** – Interactive dashboard development.
+
+## 📂 Project Structure
+
+```text
+Student_Performance_Project/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── data/
+│   └── students.csv
+│
+├── main.py
+├── app.py
+├── README.md
+└── requirements.txt
+```
+
+## 📊 Dataset Description
+
+The dataset contains 15 student records with the following columns:
 
 | Column | Description |
 |---|---|
@@ -16,80 +56,108 @@ The dataset contains 15 student records and the following columns:
 | Study_Hours | Hours spent studying |
 | Attendance | Attendance percentage |
 | Previous_Score | Previous academic score |
-| Exam_Score | Current exam score |
+| Exam_Score | Current examination score |
 
-## Technologies Used
+### Feature Engineering
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Streamlit (interactive dashboard)
+Two additional columns were created:
 
-## Analysis Performed
+- **Score_Improvement:** Difference between current exam score and previous score.
+- **Performance:** Categorizes students into:
+  - Excellent (80 and above)
+  - Good (60–79)
+  - Needs Improvement (below 60)
 
-- Dataset exploration and statistical summaries
-- Missing-value and duplicate checks
-- Data filtering and sorting
-- Grouping and aggregation
-- Score improvement calculation
-- Student performance categorization
-- Performance distribution analysis
-
-## Visualizations
+## 📈 Data Analysis
 
 The project includes:
 
-1. Bar chart: Average exam scores by study hours.
-2. Scatter plot: Study hours versus exam scores.
-3. Histogram: Distribution of exam scores.
-4. Pie chart: Student performance distribution.
+- Dataset exploration and statistical summaries.
+- Missing-value and duplicate checks.
+- Data filtering and sorting.
+- Grouping and aggregation.
+- Feature engineering.
+- Performance categorization.
+- Correlation exploration.
 
-## Key Findings
+## 📊 Visualizations
 
-- Study hours generally show a positive relationship with exam scores.
-- Higher attendance generally appears alongside higher exam scores.
+The dashboard includes four interactive visualizations:
+
+1. **Bar Chart:** Average exam score by study hours.
+2. **Scatter Plot:** Relationship between study hours and exam scores.
+3. **Histogram:** Distribution of exam scores.
+4. **Pie Chart:** Distribution of student performance categories.
+
+## 🎛️ Interactive Dashboard Features
+
+- Dynamic KPI cards.
+- Filter students by study hours.
+- Filter students by performance category.
+- Display filtered student records.
+- Calculate statistics based on selected filters.
+- Interactive charts that update automatically.
+- Empty-result handling.
+- Custom cool-blue dashboard theme.
+
+## 🔍 Key Findings
+
+Based on the 15-student sample dataset:
+
+- Students who study more hours generally tend to achieve higher exam scores.
+- Higher attendance appears to be associated with better exam performance.
 - 7 out of 15 students improved their scores compared with their previous scores.
-- Students are evenly distributed across the three performance categories.
+- Student performance is distributed across three categories: Excellent, Good, and Needs Improvement.
 
-## Project Structure
+**Note:** These observations describe patterns in this small dataset. They do not establish causation or necessarily represent a larger student population.
 
-```text
-Student_Performance_Project/
-│
-├── data/
-│   └── students.csv
-│
-├── main.py
-├── README.md
-└── requirements.txt
+## 💻 Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/student-performance-dashboard.git
 ```
 
-## How to Run Locally
+### 2. Navigate to the project directory
 
-1. Clone this repository.
-2. Install the required libraries:
+```bash
+cd student-performance-dashboard
+```
+
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the analysis:
+### 4. Run the Streamlit application
 
 ```bash
-python main.py
+streamlit run app.py
 ```
 
-## Limitations
+## ⚠️ Limitations
 
-This project uses a small dataset of 15 students. Its findings are useful for practicing data analysis but should not be generalized to all students or interpreted as proof of causation.
+- The dataset contains only 15 student records.
+- The findings may not generalize to larger student populations.
+- Correlation does not necessarily imply causation.
+- More data and additional features would be needed for deeper analysis.
 
-## Future Improvements
+## 🔮 Future Improvements
 
-- Build an interactive Streamlit dashboard.
-- Add interactive filters and visualizations.
-- Explore larger student-performance datasets.
+- Use a larger real-world student dataset.
+- Add more advanced statistical analysis.
+- Explore machine learning models for predicting student performance.
+- Add more interactive visualizations.
+- Include additional student-related features.
 
-## Author
+## 👨‍💻 Author
 
-Created as a practical Python data-analysis project.
+**Zodiac-AST**
+
+GitHub: [zodiac-ast](https://github.com/zodiac-ast)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and try the live dashboard!
